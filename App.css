@@ -1,0 +1,53 @@
+/* Whole screen */
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #0d6efd, #1e3c72);
+}
+
+/* Content area takes full screen below navbar */
+.content-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;   /* vertical center */
+  padding: 40px;
+}
+
+/* FIXED SAME SIZE FOR ALL PAGES */
+.page-box {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 75vh;   /* para flexible */
+  background: white;
+  border-radius: 15px;
+  padding: 50px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+/* Heading style */
+h2 {
+  color: #0d6efd;
+  font-weight: bold;
+}
+.profile-img {
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid #646cff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+.page-box-bg {
+  background-image: url('../assets/background.jpg'); /* adjust relative path if needed */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white; /* for contrast */
+  background-color: rgba(0, 0, 0, 0.5); /* semi-transparent dark overlay */
+backdrop-filter: blur(4px); /* optional blur */
+}
+.text-white {
+  color: white;
+}

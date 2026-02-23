@@ -1,0 +1,83 @@
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== ROOT SETTINGS ===== */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* === YOUR COLOR THEME === */
+  --primary: #646cff;
+  --primary-hover: #535bf2;
+  --dark-bg: #242424;
+  --text-light: rgba(255, 255, 255, 0.87);
+  --text-dark: #213547;
+  --card-bg: #ffffff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== FULL WIDTH ROOT ===== */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #646cff, #535bf2);
+  color: var(--text-light);
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3, h4, h5 {
+  font-weight: 600;
+}
+
+/* ===== LINKS ===== */
+a {
+  font-weight: 500;
+  color: var(--primary);
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-hover);
+}
+
+/* ===== BUTTONS ===== */
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--primary);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* ===== CARD STYLE (for page-box) ===== */
+.page-box {
+  background: var(--card-bg);
+  color: var(--text-dark);
+  border-radius: 15px;
+  padding: 50px;
+  
+}
